@@ -108,19 +108,19 @@ const Home = () => {
 
       <section className="story" id="story">
         <motion.div
-          initial={{ opacity: 0, x: -100 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: false, amount: 0.3 }}
+          //   initial={{ opacity: 0, x: -100 }}
+          //   whileInView={{ opacity: 1, x: 0 }}
+          //   transition={{ duration: 0.8 }}
+          //   viewport={{ once: false, amount: 0.3 }}
           className="story-img"
         >
           <img src={story} alt="Floral designer arranging bouquets" />
         </motion.div>
         <motion.div
-          initial={{ opacity: 0, x: 100 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: false, amount: 0.3 }}
+          //   initial={{ opacity: 0, x: 100 }}
+          //   whileInView={{ opacity: 1, x: 0 }}
+          //   transition={{ duration: 0.8 }}
+          //   viewport={{ once: false, amount: 0.3 }}
           className="story-content"
         >
           <h3>Our Story</h3>
