@@ -990,6 +990,7 @@ body {
 
   .footer-container {
     padding: 70px 24px 40px;
+    align-items: anchor-center;
     gap: 40px;
   }
 
